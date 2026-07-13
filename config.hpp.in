@@ -1,0 +1,5 @@
+#define PROJECT_NAME "${PROJECT_NAME}"
+#define PROJECT_VERSION "${PROJECT_VERSION}"
+#define PROJECT_DESCRIPTION "${PROJECT_DESCRIPTION}"
+#define AUTHOR "Brayan M. Salazar"
+#define AUTHOR_MAIL "brayanms.hpp@icloud.com"
